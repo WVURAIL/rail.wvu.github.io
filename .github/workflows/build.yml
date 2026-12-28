@@ -32,7 +32,7 @@ jobs:
         npm test --prefix .github/site-tools
         node --test .github/tests/tools.test.cjs
     - name: Set up Ruby
-      uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
+      uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1
       with:
         ruby-version: '3.4'
         bundler-cache: true
@@ -133,7 +133,7 @@ jobs:
       # so the daily Pages run publishes new lessons. See dspira/README.md.
       run: python3 dspira/tools/assemble.py --out .dependencies/dspira
     - name: Install locked lesson dependencies
-      uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
+      uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1
       with:
         ruby-version: '3.4'
         bundler-cache: true
@@ -184,7 +184,7 @@ jobs:
         path: .dependencies/lightwork
         persist-credentials: false
     - name: Install locked memo dependencies
-      uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
+      uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1
       with:
         ruby-version: '3.4'
         bundler-cache: true
