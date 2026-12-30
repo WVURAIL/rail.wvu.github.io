@@ -1,0 +1,93 @@
+---
+layout: wvu
+title: Where did my page go?
+permalink: /moved/
+meta_title: "Where Did My Page Go? Old wvurail.org Pages | WVU RAIL"
+description: "Find the new address of a page from the old wvurail.org sites: the DSPIRA lessons and course, Classroom Radio Astronomy, the LightWork memos and the lab's pages."
+---
+{%- comment %}
+Old pages against new pages, for a visitor who knows the wvurail.org sites.
+
+Everything here comes from _data/moved_pages.yml, which
+.github/scripts/make_moved_pages.py writes from .github/old-addresses.csv.
+The tables list the old pages by the name they had. The search box
+(assets/js/moved.js) knows every row of the table, files and pictures too.
+Without JavaScript the box stays hidden and the tables still work.
+{% endcomment -%}
+
+<div class="interior-head">
+   <div class="container">
+      <div class="row">
+         <div class="col-24 col-lg-16">
+            <h1 class="antonia-light interior-title text-wvu-blue mb-4">Where did my page go?</h1>
+            <p class="mb-0">
+               The lab's websites moved from wvurail.org to rail.wvu.edu, and many pages have a new name and a new address. This page lists each old page beside its new one. The old sites stay open until July 1, 2028.
+            </p>
+         </div>
+      </div>
+   </div>
+</div>
+
+<div class="py-5">
+   <div class="container">
+      <div class="row">
+         <div class="col-24 col-lg-16">
+            <div id="moved-search" hidden>
+               <h2 class="antonia-light h2 mb-3">Find a page</h2>
+               <label for="moved-query" class="form-label">Type part of the old page's name, or paste its old address</label>
+               <input type="search" class="form-control" id="moved-query" autocomplete="off" spellcheck="false"
+                      placeholder="For example: calibrate, or wvurail.org/dspira-lessons/LNA">
+               <p id="moved-answer" class="mt-3 mb-0" role="status"></p>
+            </div>
+
+            <nav aria-label="Old sites" class="mt-4">
+               <p class="mb-2">Or choose the old site you used:</p>
+               <ul>
+                  {%- for site in site.data.moved_pages.sites %}
+                  <li><a href="#{{ site.name | slugify }}">{{ site.name }}</a> ({{ site.address }})</li>
+                  {%- endfor %}
+               </ul>
+            </nav>
+         </div>
+      </div>
+
+      {%- for site in site.data.moved_pages.sites %}
+      <div class="row mt-5">
+         <div class="col-24">
+            <h2 class="antonia-light h2 mb-3" id="{{ site.name | slugify }}">{{ site.name }}</h2>
+            <p>Pages that were at {{ site.address }}.</p>
+            <div class="table-responsive">
+               <table class="table moved-table">
+                  <thead>
+                     <tr>
+                        <th scope="col">Old page</th>
+                        <th scope="col">New page</th>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     {%- for page in site.pages %}
+                     <tr data-old="{{ page.old | escape }}">
+                        <td>{{ page.old_name | escape }}<br><small class="text-muted text-break">wvurail.org/{{ page.old | escape }}</small></td>
+                        <td><a href="{{ page.new | relative_url }}">{{ page.new_name | escape }}</a></td>
+                     </tr>
+                     {%- endfor %}
+                  </tbody>
+               </table>
+            </div>
+         </div>
+      </div>
+      {%- endfor %}
+
+      <div class="row mt-5">
+         <div class="col-24 col-lg-16">
+            <h2 class="antonia-light h2 mb-3">Not in the list?</h2>
+            <p class="mb-0">
+               Files, pictures and slides moved too. Paste the old address in the box above, or <a href="mailto:{{ site.email }}?subject=Old%20page%20I%20cannot%20find">write to us</a> with the address and we will find it.
+            </p>
+         </div>
+      </div>
+   </div>
+</div>
+
+<script type="application/json" id="moved-rows">{{ site.data.moved_pages.rows | jsonify }}</script>
+<script src="{{ '/assets/js/moved.js' | relative_url }}" defer></script>

@@ -1,0 +1,678 @@
+# Written by .github/scripts/make_moved_pages.py from .github/old-addresses.csv.
+# Do not edit by hand: change the table, run the script, commit both.
+#
+# sites: the old pages with their names, as /moved/ lists them.
+# rows:  every row of the table, [old, new], for the search box. An old
+#        address is given without https://wvurail.org/ and a new one without
+#        https://rail.wvu.edu.
+sites:
+  - name: "DSPIRA lessons"
+    address: "wvurail.org/dspira-lessons"
+    pages:
+      - {"old_name": "About", "old": "dspira-lessons/about/", "new_name": "About DSPIRA", "new": "/dspira/about/"}
+      - {"old_name": "All Lessons", "old": "dspira-lessons/all/", "new_name": "All lessons", "new": "/dspira/all/"}
+      - {"old_name": "Antennas Forum", "old": "dspira-lessons/forum/antennas", "new_name": "Help", "new": "/dspira/forum/"}
+      - {"old_name": "Astronomy", "old": "dspira-lessons/categories/astronomy/", "new_name": "Astronomy", "new": "/dspira/categories/astronomy/"}
+      - {"old_name": "Astronomy Activity : Understanding Celestial Coordinate Systems", "old": "dspira-lessons/A2UnderstandingCeleCoords", "new_name": "Understanding celestial coordinate systems", "new": "/dspira/understanding-celestial-coordinates/"}
+      - {"old_name": "Astronomy Forum", "old": "dspira-lessons/forum/astronomy", "new_name": "Help", "new": "/dspira/forum/"}
+      - {"old_name": "Basic Astronomy", "old": "dspira-lessons/categories/basic-astronomy/", "new_name": "Astronomy", "new": "/dspira/categories/astronomy/"}
+      - {"old_name": "Build a Simple Spectrometer", "old": "dspira-lessons/Simple_Spectrometer", "new_name": "Build a simple spectrometer", "new": "/dspira/building-a-simple-spectrometer/"}
+      - {"old_name": "Computer and Software Needs for the Horn Telescope Spectrometer", "old": "dspira-lessons/HornOperation_computerSystems", "new_name": "Computer and software needs for the horn telescope spectrometer", "new": "/dspira/telescope-computer-requirements/"}
+      - {"old_name": "Detailed Instructions for Assembling the CAN", "old": "dspira-lessons/assemblingcan", "new_name": "Assemble the can and antenna", "new": "/dspira/assembling-the-feed-can/"}
+      - {"old_name": "Detailed LNA Construction Instructions", "old": "dspira-lessons/DetailedLNAInstructions", "new_name": "Detailed LNA construction instructions", "new": "/dspira/lna-construction/"}
+      - {"old_name": "Determining a Velocity Curve of the Milky Way Galaxy", "old": "dspira-lessons/Astronomy_VelocityCurve_Overview", "new_name": "Determining a velocity curve of the Milky Way Galaxy", "new": "/dspira/milky-way-velocity-curve/"}
+      - {"old_name": "Digital Signal Processing", "old": "dspira-lessons/categories/digital-signal-processing/", "new_name": "Digital signal processing", "new": "/dspira/categories/digital-signal-processing/"}
+      - {"old_name": "Digital Signal Processing Forum", "old": "dspira-lessons/forum/dsp", "new_name": "Help", "new": "/dspira/forum/"}
+      - {"old_name": "Digital Signal Processsing", "old": "dspira-lessons/dsp", "new_name": "Digital signal processing lectures and demonstrations", "new": "/dspira/digital-signal-processing-lectures/"}
+      - {"old_name": "Digital Signal Processsing using GNURadio - Digital Filter", "old": "dspira-lessons/dsplab-filters/", "new_name": "Digital signal processing using GNU Radio: Digital filter", "new": "/dspira/dsp-lab-digital-filters/"}
+      - {"old_name": "Digital Signal Processsing using GNURadio - Fourier Analysis", "old": "dspira-lessons/dsplab-fourier1/", "new_name": "Digital signal processing using GNU Radio: Fourier analysis", "new": "/dspira/dsp-lab-fourier-series/"}
+      - {"old_name": "Digital Signal Processsing using GNURadio - Fourier Analysis and Radio Astronomy", "old": "dspira-lessons/dsplab-fourier2/", "new_name": "Digital signal processing using GNU Radio: Fourier analysis and radio astronomy", "new": "/dspira/dsp-lab-radio-astronomy/"}
+      - {"old_name": "Digital Signal Processsing using GNURadio - Introductory Lab", "old": "dspira-lessons/dsplab-intro/", "new_name": "Digital signal processing using GNU Radio: Introductory lab", "new": "/dspira/dsp-lab-introduction/"}
+      - {"old_name": "Digital Signal Processsing using GNURadio - Software Defined Radio", "old": "dspira-lessons/dsplab-sdr/", "new_name": "Digital signal processing using GNU Radio: Software-defined radio", "new": "/dspira/dsp-lab-software-defined-radio/"}
+      - {"old_name": "Download and Install WVURAIL Radio Astronomy OS for Raspberry Pi", "old": "dspira-lessons/RaspberryPi-OsInstall", "new_name": "Raspberry Pi", "new": "/dspira/raspberry-pi-overview/"}
+      - {"old_name": "DSPIRA Assiciate Research Labs", "old": "dspira-lessons/labs/", "new_name": "Where DSPIRA is used", "new": "/dspira/where-dspira-is-used/"}
+      - {"old_name": "DSPIRA Forum", "old": "dspira-lessons/forum/", "new_name": "Help", "new": "/dspira/forum/"}
+      - {"old_name": "Earths Speed around Sun", "old": "dspira-lessons/categories/earths-speed-around-sun/", "new_name": "Measuring the Earth's speed around the Sun", "new": "/dspira/measuring-earths-orbital-speed/"}
+      - {"old_name": "Electronics Forum", "old": "dspira-lessons/forum/electronics", "new_name": "Help", "new": "/dspira/forum/"}
+      - {"old_name": "Gnuradio", "old": "dspira-lessons/categories/gnuradio/", "new_name": "Software setup", "new": "/dspira/categories/software-setup/"}
+      - {"old_name": "GNURadio Forum", "old": "dspira-lessons/forum/gnuradio", "new_name": "Help", "new": "/dspira/forum/"}
+      - {"old_name": "Horn & Can Assembly", "old": "dspira-lessons/Horn_can", "new_name": "Horn and can assembly", "new": "/dspira/horn-and-feed-can-assembly/"}
+      - {"old_name": "Horn Construction", "old": "dspira-lessons/categories/horn-construction/", "new_name": "Horn construction", "new": "/dspira/categories/horn-construction/"}
+      - {"old_name": "Horn Construction Information", "old": "dspira-lessons/Horn_Construction_Information", "new_name": "Horn construction information", "new": "/dspira/horn-construction-guide/"}
+      - {"old_name": "Horn Operation", "old": "dspira-lessons/categories/horn-operation/", "new_name": "Observing", "new": "/dspira/categories/observing/"}
+      - {"old_name": "Horn Operation Tutorials", "old": "dspira-lessons/HornOperation_Tutorials", "new_name": "Observing", "new": "/dspira/categories/observing/"}
+      - {"old_name": "Horn Telescope Spectrometer Description", "old": "dspira-lessons/HornOperation_spectrometer_description", "new_name": "Horn telescope spectrometer description", "new": "/dspira/spectrometer-overview/"}
+      - {"old_name": "How Fast Are We Moving?", "old": "dspira-lessons/HowFastAreWeMoving", "new_name": "How fast are we moving?", "new": "/dspira/how-fast-are-we-moving/"}
+      - {"old_name": "How to Calibrate the Horn Telescope", "old": "dspira-lessons/HornOperation_Calibration", "new_name": "How to calibrate the horn telescope", "new": "/dspira/calibrating-the-horn-telescope/"}
+      - {"old_name": "Images", "old": "dspira-lessons/images/", "new_name": "DSPIRA home page", "new": "/dspira/"}
+      - {"old_name": "Installing GNURadio", "old": "dspira-lessons/GNURadio_Installation", "new_name": "Installing GNU Radio", "new": "/dspira/installing-gnu-radio/"}
+      - {"old_name": "Installing gr-radio_astro", "old": "dspira-lessons/gr_radio_astro_Installation", "new_name": "Installing gr-radio_astro, the telescope software", "new": "/dspira/install-software/"}
+      - {"old_name": "Installing gr-radio_astro on Ubuntu 20.04", "old": "dspira-lessons/gr_radio_astro_Installation_Ubuntu20", "new_name": "Installing gr-radio_astro, the telescope software", "new": "/dspira/install-software/"}
+      - {"old_name": "Installing Ubuntu", "old": "dspira-lessons/Ubuntu_Installation", "new_name": "Installing Ubuntu", "new": "/dspira/installing-ubuntu/"}
+      - {"old_name": "Installing Ubuntu 22.04 with spectrometer_w_cal.grc on Bootable Flashdrive", "old": "dspira-lessons/Install_Ubuntu_spectrometer_onFlashdrive", "new_name": "Installing Ubuntu 22.04 with spectrometer_w_cal.grc on a bootable flash drive", "new": "/dspira/ubuntu-spectrometer-bootable-usb/"}
+      - {"old_name": "Instructions on Running spectrometer_w_cal", "old": "dspira-lessons/spectrometer_w_cal_Instructions", "new_name": "Running the calibrated spectrometer", "new": "/dspira/running-the-spectrometer/"}
+      - {"old_name": "Interferometry", "old": "dspira-lessons/Interferometry", "new_name": "Interferometry", "new": "/dspira/interferometry/"}
+      - {"old_name": "IQ Mixing - Quadrature Signals", "old": "dspira-lessons/iq/", "new_name": "I/Q quadrature sampling", "new": "/dspira/iq/"}
+      - {"old_name": "Labs", "old": "dspira-lessons/categories/labs/", "new_name": "Community labs", "new": "/dspira/categories/community-labs/"}
+      - {"old_name": "Lesson Modules", "old": "dspira-lessons/lesson-modules/", "new_name": "All lessons", "new": "/dspira/all/"}
+      - {"old_name": "Lessons home page", "old": "dspira-lessons/", "new_name": "DSPIRA home page", "new": "/dspira/"}
+      - {"old_name": "Level: Hobbyists", "old": "dspira-lessons/tags/hobbyists", "new_name": "All lessons", "new": "/dspira/all/"}
+      - {"old_name": "Level: School-Teachers", "old": "dspira-lessons/tags/school-teachers", "new_name": "All lessons", "new": "/dspira/all/"}
+      - {"old_name": "Level: Students", "old": "dspira-lessons/tags/students", "new_name": "All lessons", "new": "/dspira/all/"}
+      - {"old_name": "Low Noise Amplifier (LNA) Options", "old": "dspira-lessons/LNA", "new_name": "Low-noise amplifier (LNA) options", "new": "/dspira/lna/"}
+      - {"old_name": "Making Waves with Fourier Series", "old": "dspira-lessons/MakingWavesFourier", "new_name": "Making waves with Fourier series", "new": "/dspira/making-waves-with-fourier-series/"}
+      - {"old_name": "Measuring the Earth's Speed around the Sun", "old": "dspira-lessons/EarthAroundSun", "new_name": "Measuring the Earth's speed around the Sun", "new": "/dspira/measuring-earths-orbital-speed/"}
+      - {"old_name": "New Post", "old": "dspira-lessons/newpost/", "new_name": "Contribute a DSPIRA lesson", "new": "/dspira/contribute/"}
+      - {"old_name": "Other Horn Designs", "old": "dspira-lessons/Other_Horn_Designs", "new_name": "Other horn designs", "new": "/dspira/alternative-horn-designs/"}
+      - {"old_name": "PlutoSDR software Installation", "old": "dspira-lessons/PlutoSDR_installation", "new_name": "Installing PlutoSDR software", "new": "/dspira/installing-plutosdr/"}
+      - {"old_name": "Raspberry Pi", "old": "dspira-lessons/categories/raspberry-pi/", "new_name": "Software setup", "new": "/dspira/categories/software-setup/"}
+      - {"old_name": "Raspberry Pi", "old": "dspira-lessons/RaspberryPi", "new_name": "Raspberry Pi", "new": "/dspira/raspberry-pi-overview/"}
+      - {"old_name": "Running the systemp_w_calibration.grc Program", "old": "dspira-lessons/HornOperation_runningSpectrometer", "new_name": "Running the calibrated spectrometer", "new": "/dspira/running-the-spectrometer/"}
+      - {"old_name": "SDR Options", "old": "dspira-lessons/SDR", "new_name": "SDR options", "new": "/dspira/sdr/"}
+      - {"old_name": "Setting Up a 2 Horn Interferometer", "old": "dspira-lessons/SettingUp2HornInterferometer", "new_name": "Setting up a two-horn interferometer", "new": "/dspira/setting-up-a-two-horn-interferometer/"}
+      - {"old_name": "Setting up the Telescope", "old": "dspira-lessons/Telescope_Setup", "new_name": "Setting up the telescope", "new": "/dspira/setting-up-the-telescope/"}
+      - {"old_name": "Spectrometer Source Block Settings", "old": "dspira-lessons/Spectrometer_sourceblock_settings", "new_name": "Spectrometer source block settings", "new": "/dspira/spectrometer-source-settings/"}
+      - {"old_name": "Steps for Installing Software on a Computer", "old": "dspira-lessons/BuildingHorn_SoftwareInfo", "new_name": "Steps for installing software on a computer", "new": "/dspira/telescope-software-overview/"}
+      - {"old_name": "Telescope Hardware Setup", "old": "dspira-lessons/categories/telescope-hardware-setup/", "new_name": "Receiver electronics", "new": "/dspira/categories/receiver-electronics/"}
+      - {"old_name": "Telescope Operation", "old": "dspira-lessons/categories/telescope-operation/", "new_name": "Observing", "new": "/dspira/categories/observing/"}
+      - {"old_name": "Telescope Software Setup", "old": "dspira-lessons/categories/telescope-software-setup/", "new_name": "Software setup", "new": "/dspira/categories/software-setup/"}
+      - {"old_name": "The Milky Way Galaxy", "old": "dspira-lessons/Astro_MWG", "new_name": "The Milky Way Galaxy", "new": "/dspira/milky-way-galaxy/"}
+      - {"old_name": "Tools for Observational Astronomy", "old": "dspira-lessons/ObserveTools", "new_name": "Tools for observational astronomy", "new": "/dspira/observation-planning-tools/"}
+      - {"old_name": "Tour", "old": "dspira-lessons/tour", "new_name": "DSPIRA home page", "new": "/dspira/"}
+      - {"old_name": "User Levels", "old": "dspira-lessons/user-levels/", "new_name": "For teachers", "new": "/dspira/teach/"}
+      - {"old_name": "What Can a Horn Telescope Measure?", "old": "dspira-lessons/HornOperation_Intro", "new_name": "What can a horn telescope measure?", "new": "/dspira/what-a-horn-telescope-measures/"}
+      - {"old_name": "What is a Horn Telescope?", "old": "dspira-lessons/HornTelescope_IntroVideo", "new_name": "What is a horn telescope?", "new": "/dspira/horn-telescope-introduction/"}
+      - {"old_name": "What is Needed to Build a Horn Radio Telescope", "old": "dspira-lessons/BuildingHornTelescope_Overview", "new_name": "What is needed to build a horn radio telescope", "new": "/dspira/building-a-horn-telescope/"}
+      - {"old_name": "WISRD Radio Astronomy Group", "old": "dspira-lessons/categories/wisrd-radio-astronomy-group/", "new_name": "Community labs", "new": "/dspira/categories/community-labs/"}
+      - {"old_name": "WISRD update", "old": "dspira-lessons/WISRDUpdate", "new_name": "Cosmic rays and radio, at the WISRD lab", "new": "/dspira/wisrd-cosmic-rays-and-radio/"}
+      - {"old_name": "WVURAIL", "old": "dspira-lessons/wvurail/", "new_name": "DSPIRA home page", "new": "/dspira/"}
+  - name: "DSPIRA course"
+    address: "wvurail.org/dspira"
+    pages:
+      - {"old_name": "1.1. Random Signals and Sampling", "old": "dspira/Delete/01_1/", "new_name": "Digital signal processing using GNU Radio: Introductory lab", "new": "/dspira/dsp-lab-introduction/"}
+      - {"old_name": "3.1. Fourier Series and Fourier Transforms", "old": "dspira/Delete/03_1/", "new_name": "Digital signal processing using GNU Radio: Fourier analysis", "new": "/dspira/dsp-lab-fourier-series/"}
+      - {"old_name": "A Very Very Basic Linux Cheat Sheet", "old": "dspira/linux/", "new_name": "The command line and Git", "new": "/dspira/command-line-and-git/"}
+      - {"old_name": "Course home page", "old": "dspira/", "new_name": "DSPIRA home page", "new": "/dspira/"}
+      - {"old_name": "DSP Lectures", "old": "dspira/lectures/", "new_name": "DSPIRA teacher downloads and editable materials", "new": "/dspira/teaching-resources/"}
+      - {"old_name": "Fourier Analysis", "old": "dspira/Delete/fourier/", "new_name": "Build a wave from harmonics", "new": "/dspira/fourier/"}
+      - {"old_name": "GNU Radio and GBT", "old": "dspira/gbtdrift/", "new_name": "Green Bank Telescope drift scan", "new": "/dspira/notebooks/gbt-drift/"}
+      - {"old_name": "GRC flowgraphs", "old": "dspira/grc-flowgraphs/", "new_name": "DSPIRA signal-processing exercise downloads", "new": "/dspira/dsp-examples/"}
+      - {"old_name": "Lab 1: Introduction to GNU Radio and Signals", "old": "dspira/labs/01", "new_name": "Digital signal processing using GNU Radio: Introductory lab", "new": "/dspira/dsp-lab-introduction/"}
+      - {"old_name": "Lab 2: Software Defined Radio - Hardware", "old": "dspira/labs/02", "new_name": "Digital signal processing using GNU Radio: Software-defined radio", "new": "/dspira/dsp-lab-software-defined-radio/"}
+      - {"old_name": "Lab 3: Fourier Analysis", "old": "dspira/labs/03", "new_name": "Digital signal processing using GNU Radio: Fourier analysis", "new": "/dspira/dsp-lab-fourier-series/"}
+      - {"old_name": "Lab 4: Digital Filters", "old": "dspira/labs/04", "new_name": "Digital signal processing using GNU Radio: Digital filter", "new": "/dspira/dsp-lab-digital-filters/"}
+      - {"old_name": "Lab 5: Fourier Analysis - Expert Mode!", "old": "dspira/labs/05", "new_name": "Digital signal processing using GNU Radio: Fourier analysis and radio astronomy", "new": "/dspira/dsp-lab-radio-astronomy/"}
+      - {"old_name": "Lab 6: A Radio Telescope", "old": "dspira/labs/06", "new_name": "What is needed to build a horn radio telescope", "new": "/dspira/building-a-horn-telescope/"}
+      - {"old_name": "Lab 7: Observations", "old": "dspira/labs/07", "new_name": "Observations: Mapping the sky and measuring the rotation curve", "new": "/dspira/observing-and-mapping-the-sky/"}
+      - {"old_name": "Lab Modules", "old": "dspira/labs", "new_name": "The DSPIRA course", "new": "/dspira/course/"}
+      - {"old_name": "Lecture Slides from Dr. Loren Anderson", "old": "dspira/lectures/astronomy/", "new_name": "DSPIRA teacher downloads and editable materials", "new": "/dspira/teaching-resources/#astronomy-slides"}
+      - {"old_name": "Lecture Slides from Dr. Loren Anderson (2018)", "old": "dspira/lectures/2018/", "new_name": "DSPIRA teacher downloads and editable materials", "new": "/dspira/teaching-resources/"}
+      - {"old_name": "Resources", "old": "dspira/resources/", "new_name": "DSPIRA teacher downloads and editable materials", "new": "/dspira/teaching-resources/"}
+  - name: "Classroom Radio Astronomy"
+    address: "wvurail.org/cra"
+    pages:
+      - {"old_name": "Classroom Radio Astronomy", "old": "cra/", "new_name": "For teachers", "new": "/dspira/teach/"}
+  - name: "LightWork memos"
+    address: "wvurail.org/lightwork"
+    pages:
+      - {"old_name": "Lightwork Memo Series", "old": "lightwork/", "new_name": "LightWork memos", "new": "/lightwork/"}
+  - name: "The lab's site"
+    address: "wvurail.org"
+    pages:
+      - {"old_name": "Blog", "old": "blog", "new_name": "RAIL home page", "new": "/"}
+      - {"old_name": "CHIME", "old": "chime/", "new_name": "Research", "new": "/where-we-work/"}
+      - {"old_name": "Contact", "old": "contact/", "new_name": "Contact", "new": "/contact/"}
+      - {"old_name": "Coordinates web app", "old": "apps/coord/", "new_name": "Coordinate converter", "new": "/tools/coord/"}
+      - {"old_name": "Digital Signal Processing in Radio Astronomy (RET)", "old": "ret-dspira/", "new_name": "Education", "new": "/education/"}
+      - {"old_name": "DSPIRA 2017", "old": "dspira-2017/", "new_name": "DSPIRA 2017", "new": "/education/dspira-2017/"}
+      - {"old_name": "DSPIRA 2018", "old": "dspira-2018/", "new_name": "DSPIRA 2018", "new": "/education/dspira-2018/"}
+      - {"old_name": "DSPIRA 2019", "old": "dspira-2019/", "new_name": "DSPIRA 2019", "new": "/education/dspira-2019/"}
+      - {"old_name": "DSPIRA talks", "old": "dspiratalk/", "new_name": "Education", "new": "/education/"}
+      - {"old_name": "FRB", "old": "frb/", "new_name": "Research", "new": "/where-we-work/"}
+      - {"old_name": "HIRAX", "old": "hirax/", "new_name": "Research", "new": "/where-we-work/"}
+      - {"old_name": "Home page", "old": "", "new_name": "RAIL home page", "new": "/"}
+      - {"old_name": "ICE System", "old": "ICE/", "new_name": "Research", "new": "/where-we-work/"}
+      - {"old_name": "Image Credits", "old": "credits/", "new_name": "RAIL home page", "new": "/"}
+      - {"old_name": "Local Sidereal Time", "old": "apps/lst", "new_name": "Local sidereal time", "new": "/tools/lst/"}
+      - {"old_name": "People", "old": "people", "new_name": "People", "new": "/people/"}
+      - {"old_name": "Projects", "old": "projects", "new_name": "Research", "new": "/where-we-work/"}
+      - {"old_name": "Web Apps for general Astronomy", "old": "apps/", "new_name": "Astronomy web apps", "new": "/tools/"}
+      - {"old_name": "Welcome to WVU RAIL!", "old": "blog/welcome-to-jekyll", "new_name": "RAIL home page", "new": "/"}
+rows:
+  - ["", "/"]
+  - ["ICE/", "/where-we-work/"]
+  - ["README.md", "/"]
+  - ["_pages/isec.pdf", "/assets/reports/2019/isec-2019-dspira-slides.pdf"]
+  - ["apps/", "/tools/"]
+  - ["apps/coord/", "/tools/coord/"]
+  - ["apps/coord/index.html", "/tools/coord/"]
+  - ["apps/index.html", "/tools/"]
+  - ["apps/lst", "/tools/lst/"]
+  - ["apps/lst/", "/tools/lst/"]
+  - ["apps/lst/index.html", "/tools/lst/"]
+  - ["blog", "/"]
+  - ["blog/", "/"]
+  - ["blog/index.html", "/"]
+  - ["blog/welcome-to-jekyll", "/"]
+  - ["chime/", "/where-we-work/"]
+  - ["contact/", "/contact/"]
+  - ["cra/", "/dspira/teach/"]
+  - ["cra/Files_uploaded/20181024_080339.jpg", "/dspira/teach/"]
+  - ["cra/Files_uploaded/APPhysics_AstroLesson7_GalacticPlaneObservation2_2019.pdf", "/dspira/assets/worksheets/velocity-curve/part-2-observations.pdf"]
+  - ["cra/Files_uploaded/BuildingSpectrometer_Explained_Part1.pdf", "/dspira/assets/lessons/simple-spectrometer/build-a-spectrometer.pdf"]
+  - ["cra/Files_uploaded/Building_GnuRadio_Spectrometer_part1.pdf", "/dspira/assets/lessons/simple-spectrometer/build-a-spectrometer.pdf"]
+  - ["cra/Files_uploaded/DSPIRA_Horn_Assembly.pdf", "/dspira/assets/lessons/horn-construction/horn-and-can-assembly-2021.pdf"]
+  - ["cra/Files_uploaded/DSPIRA_Horn_Assembly_2019.pdf", "/dspira/assets/lessons/horn-construction/horn-and-can-assembly-2021.pdf"]
+  - ["cra/Files_uploaded/DSPIRA_Horn_Assembly_2019b.pdf", "/dspira/assets/lessons/horn-construction/horn-and-can-assembly-2021.pdf"]
+  - ["cra/Files_uploaded/EM_spectrum_Worksheet.jpg", "/dspira/assets/worksheets/electromagnetic-spectrum/worksheet.pdf"]
+  - ["cra/Files_uploaded/EM_spectrum_worksheet_key.jpg", "/dspira/assets/worksheets/electromagnetic-spectrum/answer-key.pdf"]
+  - ["cra/Files_uploaded/FourierTransform_Activity.pdf", "/dspira/assets/worksheets/fourier-series/worksheet.pdf"]
+  - ["cra/Files_uploaded/Hardware&Software_Needs_HornTelescope.pdf", "/dspira/telescope-computer-requirements/"]
+  - ["cra/Files_uploaded/HardwareSoftware_Needs_for_HornTelescope.pdf", "/dspira/telescope-computer-requirements/"]
+  - ["cra/Files_uploaded/HornTelescope_Design_CRA.pdf", "/dspira/assets/lessons/horn-construction/horn-design.pdf"]
+  - ["cra/Files_uploaded/Instructions_DSPIRAHorn_spectrometer_program.pdf", "/dspira/running-the-spectrometer/"]
+  - ["cra/Files_uploaded/Instructions_For_Gnuradio_spectrum_w_cal.pdf", "/dspira/running-the-spectrometer/"]
+  - ["cra/Files_uploaded/LNA_OrderingParts_Info.pdf", "/dspira/assets/hardware/assembly/parts-guide-v4.pdf"]
+  - ["cra/Files_uploaded/Neutral_Hydrogen_amplifier_v3.pdf", "/dspira/assets/hardware/design/amplifier-v3.pdf"]
+  - ["cra/Files_uploaded/Observations_CheckList.pdf", "/dspira/setting-up-the-telescope/"]
+  - ["cra/Files_uploaded/Quickstart_Instructions_for_spectrum_w_cal.pdf", "/dspira/running-the-spectrometer/"]
+  - ["cra/Files_uploaded/Students_w_Horn_parkinlot.jpg", "/dspira/teach/"]
+  - ["cra/Files_uploaded/Students_w_Horn_roof.jpg", "/dspira/teach/"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson1_2018.pdf", "/dspira/assets/worksheets/velocity-curve/horn-introduction.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson1_Followup_2018.pdf", "/dspira/assets/worksheets/velocity-curve/horn-introduction-answer-key.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson2_2018.pdf", "/dspira/assets/worksheets/velocity-curve/electromagnetic-spectrum.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson3_2018.pdf", "/dspira/assets/lessons/velocity-curve/hydrogen-21cm.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson4_2018.pdf", "/dspira/assets/lessons/velocity-curve/coordinate-systems.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson5_2018.pdf", "/dspira/assets/worksheets/velocity-curve/stellarium.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson6_GalacticPlaneObservation1_2018.pdf", "/dspira/assets/worksheets/velocity-curve/part-1-observations.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_Lesson6_GalacticPlaneObservation1_Conclusions_2018.pdf", "/dspira/assets/worksheets/velocity-curve/part-1-conclusions.pdf"]
+  - ["cra/Files_uploaded/VelocityCurve_LessonsOutline_2018.pdf", "/dspira/assets/lessons/velocity-curve/unit-outline.pdf"]
+  - ["cra/Files_uploaded/wavelengths_radiation_EM_intro.pdf", "/dspira/assets/lessons/electromagnetic-spectrum/introduction.pdf"]
+  - ["cra/README.md", "/dspira/teach/"]
+  - ["cra/Students_w_Horn_parkinlot.jpg", "/dspira/teach/"]
+  - ["cra/Students_w_Horn_roof.jpg", "/dspira/teach/"]
+  - ["credits/", "/"]
+  - ["credits/README.md", "/"]
+  - ["dspira-2017/", "/education/dspira-2017/"]
+  - ["dspira-2018/", "/education/dspira-2018/"]
+  - ["dspira-2019/", "/education/dspira-2019/"]
+  - ["dspira-jupyter/*", "/dspira/notebooks/velocity-curve/"]
+  - ["dspira-lessons/", "/dspira/"]
+  - ["dspira-lessons/A2UnderstandingCeleCoords", "/dspira/understanding-celestial-coordinates/"]
+  - ["dspira-lessons/Astro_MWG", "/dspira/milky-way-galaxy/"]
+  - ["dspira-lessons/Astronomy_VelocityCurve_Overview", "/dspira/milky-way-velocity-curve/"]
+  - ["dspira-lessons/BuildingHornTelescope_Overview", "/dspira/building-a-horn-telescope/"]
+  - ["dspira-lessons/BuildingHorn_SoftwareInfo", "/dspira/telescope-software-overview/"]
+  - ["dspira-lessons/DetailedLNAInstructions", "/dspira/lna-construction/"]
+  - ["dspira-lessons/EarthAroundSun", "/dspira/measuring-earths-orbital-speed/"]
+  - ["dspira-lessons/FilesUploaded/2Horn_AddingInterferometry_LightWorkMemo31.pdf", "/lightwork/memos/memo-031.pdf"]
+  - ["dspira-lessons/FilesUploaded/BuildingSimpleSpectrometer_Explained.pdf", "/dspira/assets/lessons/simple-spectrometer/build-a-spectrometer.pdf"]
+  - ["dspira-lessons/FilesUploaded/Cradle_Assembly_2021.pdf", "/dspira/assets/lessons/horn-construction/cradle-assembly-2021.pdf"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson1_simpleWaveform.docx", "/dspira/assets/worksheets/simple-spectrometer/01-simple-waveform.docx"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson1_simpleWaveform.pdf", "/dspira/assets/worksheets/simple-spectrometer/01-simple-waveform.pdf"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson2_MultipleSources.docx", "/dspira/assets/worksheets/simple-spectrometer/02-multiple-sources.docx"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson2_MultipleSources.pdf", "/dspira/assets/worksheets/simple-spectrometer/02-multiple-sources.pdf"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson3_FourierSeries.docx", "/dspira/assets/worksheets/simple-spectrometer/03-fourier-series.docx"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson3_FourierSeries.pdf", "/dspira/assets/worksheets/simple-spectrometer/03-fourier-series.pdf"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson4_FFT.docx", "/dspira/assets/worksheets/simple-spectrometer/04-fft.docx"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson4_FFT.pdf", "/dspira/assets/worksheets/simple-spectrometer/04-fft.pdf"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson5_Filters.docx", "/dspira/assets/worksheets/simple-spectrometer/05-filters.docx"]
+  - ["dspira-lessons/FilesUploaded/Gnuradio_Lesson5_Filters.pdf", "/dspira/assets/worksheets/simple-spectrometer/05-filters.pdf"]
+  - ["dspira-lessons/FilesUploaded/Horn&Can_Assembly_2021.pdf", "/dspira/assets/lessons/horn-construction/horn-and-can-assembly-2021.pdf"]
+  - ["dspira-lessons/FilesUploaded/HornTelescopeEquipmentList.pdf", "/dspira/setting-up-the-telescope/"]
+  - ["dspira-lessons/FilesUploaded/Interferometer_electrical_schematic.png", "/dspira/images/interferometry/electrical-schematic.png"]
+  - ["dspira-lessons/FilesUploaded/Interferometry_Additive_experimental.pdf", "/lightwork/memos/memo-031.pdf"]
+  - ["dspira-lessons/FilesUploaded/Interferometry_theory.pdf", "/lightwork/memos/memo-031.pdf"]
+  - ["dspira-lessons/FilesUploaded/LNA_OrderingParts_Info_3.pdf", "/dspira/assets/hardware/assembly/parts-guide-v4.pdf"]
+  - ["dspira-lessons/FilesUploaded/LNA_OrderingParts_Info_4.pdf", "/dspira/assets/hardware/assembly/parts-guide-v4.pdf"]
+  - ["dspira-lessons/FilesUploaded/MiniHorn_construction.pdf", "/dspira/assets/lessons/horn-construction/mini-horn-construction.pdf"]
+  - ["dspira-lessons/FilesUploaded/Neutral_Hydrogen_amplifier_v3.pdf", "/dspira/assets/hardware/design/amplifier-v3.pdf"]
+  - ["dspira-lessons/FilesUploaded/SettingUp_2%20Horn_Interferometer.pdf", "/dspira/setting-up-a-two-horn-interferometer/"]
+  - ["dspira-lessons/FilesUploaded/Stand_Assembly_2021.pdf", "/dspira/assets/lessons/horn-construction/stand-assembly-2021.pdf"]
+  - ["dspira-lessons/FilesUploaded/VelocityCurve_21cmHI.pdf", "/dspira/assets/lessons/velocity-curve/hydrogen-21cm.pdf"]
+  - ["dspira-lessons/FilesUploaded/VelocityCurve_CoordinateSystems.pdf", "/dspira/assets/lessons/velocity-curve/coordinate-systems.pdf"]
+  - ["dspira-lessons/FilesUploaded/VelocityCurve_E&MSpectrum.pdf", "/dspira/assets/worksheets/velocity-curve/electromagnetic-spectrum.pdf"]
+  - ["dspira-lessons/FilesUploaded/VelocityCurve_HornIntro.pdf", "/dspira/assets/worksheets/velocity-curve/horn-introduction.pdf"]
+  - ["dspira-lessons/FilesUploaded/VelocityCurve_HornIntro_Followup.pdf", "/dspira/assets/worksheets/velocity-curve/horn-introduction-answer-key.pdf"]
+  - ["dspira-lessons/FilesUploaded/VelocityCurve_Stellarium.pdf", "/dspira/assets/worksheets/velocity-curve/stellarium.pdf"]
+  - ["dspira-lessons/FilesUploaded/circuit%20board%20componet%20locations%20Final1.jpg", "VURAIL/os_radio_astro_hw/blob/new-site/assembly/component-locations.jpg"]
+  - ["dspira-lessons/FilesUploaded/interferometer_electrical_connections_photo.png", "/dspira/images/interferometry/electrical-connections.png"]
+  - ["dspira-lessons/FilesUploaded/interferometer_simpleSpectrometer_Lime_adding.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/interferometry/limesdr-adding.grc"]
+  - ["dspira-lessons/FilesUploaded/interferometer_simpleSpectrometer_Lime_multiplying.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/interferometry/limesdr-multiplying.grc"]
+  - ["dspira-lessons/GNURadio_Installation", "/dspira/installing-gnu-radio/"]
+  - ["dspira-lessons/HornOperation_Calibration", "/dspira/calibrating-the-horn-telescope/"]
+  - ["dspira-lessons/HornOperation_Intro", "/dspira/what-a-horn-telescope-measures/"]
+  - ["dspira-lessons/HornOperation_Tutorials", "/dspira/categories/observing/"]
+  - ["dspira-lessons/HornOperation_computerSystems", "/dspira/telescope-computer-requirements/"]
+  - ["dspira-lessons/HornOperation_runningSpectrometer", "/dspira/running-the-spectrometer/"]
+  - ["dspira-lessons/HornOperation_spectrometer_description", "/dspira/spectrometer-overview/"]
+  - ["dspira-lessons/HornTelescope_IntroVideo", "/dspira/horn-telescope-introduction/"]
+  - ["dspira-lessons/Horn_Construction_Information", "/dspira/horn-construction-guide/"]
+  - ["dspira-lessons/Horn_can", "/dspira/horn-and-feed-can-assembly/"]
+  - ["dspira-lessons/HowFastAreWeMoving", "/dspira/how-fast-are-we-moving/"]
+  - ["dspira-lessons/Install_Ubuntu_spectrometer_onFlashdrive", "/dspira/ubuntu-spectrometer-bootable-usb/"]
+  - ["dspira-lessons/Interferometry", "/dspira/interferometry/"]
+  - ["dspira-lessons/LICENSE", "/dspira/LICENSE"]
+  - ["dspira-lessons/LNA", "/dspira/lna/"]
+  - ["dspira-lessons/MakingWavesFourier", "/dspira/making-waves-with-fourier-series/"]
+  - ["dspira-lessons/ObserveTools", "/dspira/observation-planning-tools/"]
+  - ["dspira-lessons/Other_Horn_Designs", "/dspira/alternative-horn-designs/"]
+  - ["dspira-lessons/PlutoSDR_installation", "/dspira/installing-plutosdr/"]
+  - ["dspira-lessons/RaspberryPi", "/dspira/raspberry-pi-overview/"]
+  - ["dspira-lessons/RaspberryPi-OsInstall", "/dspira/raspberry-pi-overview/"]
+  - ["dspira-lessons/SDR", "/dspira/sdr/"]
+  - ["dspira-lessons/SettingUp2HornInterferometer", "/dspira/setting-up-a-two-horn-interferometer/"]
+  - ["dspira-lessons/Simple_Spectrometer", "/dspira/building-a-simple-spectrometer/"]
+  - ["dspira-lessons/Spectrometer_sourceblock_settings", "/dspira/spectrometer-source-settings/"]
+  - ["dspira-lessons/Telescope_Setup", "/dspira/setting-up-the-telescope/"]
+  - ["dspira-lessons/Ubuntu_Installation", "/dspira/installing-ubuntu/"]
+  - ["dspira-lessons/WISRDUpdate", "/dspira/wisrd-cosmic-rays-and-radio/"]
+  - ["dspira-lessons/about/", "/dspira/about/"]
+  - ["dspira-lessons/all/", "/dspira/all/"]
+  - ["dspira-lessons/all/index.html", "/dspira/all/"]
+  - ["dspira-lessons/all/page2/", "/dspira/all/"]
+  - ["dspira-lessons/all/page3/", "/dspira/all/"]
+  - ["dspira-lessons/all/page4/", "/dspira/all/"]
+  - ["dspira-lessons/all/page5/", "/dspira/all/"]
+  - ["dspira-lessons/assemblingcan", "/dspira/assembling-the-feed-can/"]
+  - ["dspira-lessons/categories/astronomy/", "/dspira/categories/astronomy/"]
+  - ["dspira-lessons/categories/astronomy/index", "/dspira/categories/astronomy/"]
+  - ["dspira-lessons/categories/astronomy/index.html", "/dspira/categories/astronomy/"]
+  - ["dspira-lessons/categories/basic-astronomy/", "/dspira/categories/astronomy/"]
+  - ["dspira-lessons/categories/basic-astronomy/index", "/dspira/categories/astronomy/"]
+  - ["dspira-lessons/categories/basic-astronomy/index.html", "/dspira/categories/astronomy/"]
+  - ["dspira-lessons/categories/digital-signal-processing/", "/dspira/categories/digital-signal-processing/"]
+  - ["dspira-lessons/categories/digital-signal-processing/index", "/dspira/categories/digital-signal-processing/"]
+  - ["dspira-lessons/categories/digital-signal-processing/index.html", "/dspira/categories/digital-signal-processing/"]
+  - ["dspira-lessons/categories/earths-speed-around-sun/", "/dspira/measuring-earths-orbital-speed/"]
+  - ["dspira-lessons/categories/earths-speed-around-sun/index", "/dspira/measuring-earths-orbital-speed/"]
+  - ["dspira-lessons/categories/earths-speed-around-sun/index.html", "/dspira/measuring-earths-orbital-speed/"]
+  - ["dspira-lessons/categories/gnuradio/", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/gnuradio/index", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/gnuradio/index.html", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/horn-construction/", "/dspira/categories/horn-construction/"]
+  - ["dspira-lessons/categories/horn-construction/index", "/dspira/categories/horn-construction/"]
+  - ["dspira-lessons/categories/horn-construction/index.html", "/dspira/categories/horn-construction/"]
+  - ["dspira-lessons/categories/horn-operation/", "/dspira/categories/observing/"]
+  - ["dspira-lessons/categories/horn-operation/index", "/dspira/categories/observing/"]
+  - ["dspira-lessons/categories/horn-operation/index.html", "/dspira/categories/observing/"]
+  - ["dspira-lessons/categories/labs/", "/dspira/categories/community-labs/"]
+  - ["dspira-lessons/categories/labs/index", "/dspira/categories/community-labs/"]
+  - ["dspira-lessons/categories/labs/index.html", "/dspira/categories/community-labs/"]
+  - ["dspira-lessons/categories/raspberry-pi/", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/raspberry-pi/index", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/raspberry-pi/index.html", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/telescope-hardware-setup/", "/dspira/categories/receiver-electronics/"]
+  - ["dspira-lessons/categories/telescope-hardware-setup/index", "/dspira/categories/receiver-electronics/"]
+  - ["dspira-lessons/categories/telescope-hardware-setup/index.html", "/dspira/categories/receiver-electronics/"]
+  - ["dspira-lessons/categories/telescope-operation/", "/dspira/categories/observing/"]
+  - ["dspira-lessons/categories/telescope-operation/index", "/dspira/categories/observing/"]
+  - ["dspira-lessons/categories/telescope-operation/index.html", "/dspira/categories/observing/"]
+  - ["dspira-lessons/categories/telescope-software-setup/", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/telescope-software-setup/index", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/telescope-software-setup/index.html", "/dspira/categories/software-setup/"]
+  - ["dspira-lessons/categories/wisrd-radio-astronomy-group/", "/dspira/categories/community-labs/"]
+  - ["dspira-lessons/categories/wisrd-radio-astronomy-group/index", "/dspira/categories/community-labs/"]
+  - ["dspira-lessons/categories/wisrd-radio-astronomy-group/index.html", "/dspira/categories/community-labs/"]
+  - ["dspira-lessons/dsp", "/dspira/digital-signal-processing-lectures/"]
+  - ["dspira-lessons/dsplab-filters/", "/dspira/dsp-lab-digital-filters/"]
+  - ["dspira-lessons/dsplab-fourier1/", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira-lessons/dsplab-fourier2/", "/dspira/dsp-lab-radio-astronomy/"]
+  - ["dspira-lessons/dsplab-intro/", "/dspira/dsp-lab-introduction/"]
+  - ["dspira-lessons/dsplab-sdr/", "/dspira/dsp-lab-software-defined-radio/"]
+  - ["dspira-lessons/feed.xml", "/dspira/feed.xml"]
+  - ["dspira-lessons/forum/", "/dspira/forum/"]
+  - ["dspira-lessons/forum/antennas", "/dspira/forum/"]
+  - ["dspira-lessons/forum/antennas/", "/dspira/forum/"]
+  - ["dspira-lessons/forum/astronomy", "/dspira/forum/"]
+  - ["dspira-lessons/forum/astronomy/", "/dspira/forum/"]
+  - ["dspira-lessons/forum/dsp", "/dspira/forum/"]
+  - ["dspira-lessons/forum/dsp/", "/dspira/forum/"]
+  - ["dspira-lessons/forum/electronics", "/dspira/forum/"]
+  - ["dspira-lessons/forum/electronics/", "/dspira/forum/"]
+  - ["dspira-lessons/forum/gnuradio", "/dspira/forum/"]
+  - ["dspira-lessons/forum/gnuradio/", "/dspira/forum/"]
+  - ["dspira-lessons/forum/index", "/dspira/forum/"]
+  - ["dspira-lessons/forum/index.html", "/dspira/forum/"]
+  - ["dspira-lessons/gr_radio_astro_Installation", "/dspira/install-software/"]
+  - ["dspira-lessons/gr_radio_astro_Installation_Ubuntu20", "/dspira/install-software/"]
+  - ["dspira-lessons/images/", "/dspira/"]
+  - ["dspira-lessons/images/01/img/*", "/dspira/dsp-lab-introduction/"]
+  - ["dspira-lessons/images/02/img/*", "/dspira/dsp-lab-software-defined-radio/"]
+  - ["dspira-lessons/images/03/img/*", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira-lessons/images/04/img/*", "/dspira/dsp-lab-digital-filters/"]
+  - ["dspira-lessons/images/05/img/*", "/dspira/dsp-lab-radio-astronomy/"]
+  - ["dspira-lessons/images/AirspyMini_samp_rate.png", "/dspira/images/receiver-electronics/airspy-mini-sample-rate.png"]
+  - ["dspira-lessons/images/Bias_T_connections.png", "/dspira/images/receiver-electronics/limesdr-bias-tee-connections.png"]
+  - ["dspira-lessons/images/Bias_T_connections_PlutoSDR.png", "/dspira/images/receiver-electronics/plutosdr-bias-tee-connections.png"]
+  - ["dspira-lessons/images/Celestial_Sphere_-_Equatorial_Coordinate_System.png", "/dspira/images/astronomy/equatorial-coordinate-system.png"]
+  - ["dspira-lessons/images/DspiraGalaxyPic2019.jpg", "/dspira/images/program/2019-dspira-group.jpg"]
+  - ["dspira-lessons/images/EarthSun.png", "/dspira/images/astronomy/earth-orbit.png"]
+  - ["dspira-lessons/images/Fourier_Series_Wave_Explorer.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/wave-explorer.grc"]
+  - ["dspira-lessons/images/Fourier_Series_Wave_Explorer.grc.zip", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/wave-explorer.grc"]
+  - ["dspira-lessons/images/GBO.svg", "/dspira/images/branding/green-bank-observatory.svg"]
+  - ["dspira-lessons/images/GBTHerman.jpg", "/dspira/images/astronomy/green-bank-telescope.jpg"]
+  - ["dspira-lessons/images/HIMap.png", "/dspira/images/astronomy/neutral-hydrogen-map.png"]
+  - ["dspira-lessons/images/HornIntro_Fig3.png", "/dspira/images/observing/hydrogen-line-peak.png"]
+  - ["dspira-lessons/images/JanskyHerman.jpg", "/dspira/images/astronomy/jansky-antenna.jpg"]
+  - ["dspira-lessons/images/Lime_General.png", "/dspira/images/receiver-electronics/limesdr-general-settings.png"]
+  - ["dspira-lessons/images/Lime_channelA.png", "/dspira/images/receiver-electronics/limesdr-channel-a.png"]
+  - ["dspira-lessons/images/Lime_connections.png", "/dspira/images/receiver-electronics/limesdr-source-connections.png"]
+  - ["dspira-lessons/images/MWG.png", "/dspira/images/astronomy/milky-way.png"]
+  - ["dspira-lessons/images/PlutoSDR_Source.png", "/dspira/images/receiver-electronics/plutosdr-source.png"]
+  - ["dspira-lessons/images/PlutoSDR_freq.png", "/dspira/images/receiver-electronics/plutosdr-frequency.png"]
+  - ["dspira-lessons/images/PlutoSDR_samp_rate.png", "/dspira/images/receiver-electronics/plutosdr-sample-rate.png"]
+  - ["dspira-lessons/images/PlutoSDR_sourceBlock_connections.png", "/dspira/images/receiver-electronics/plutosdr-source-connections.png"]
+  - ["dspira-lessons/images/RTL_SDR_samp_rate.png", "/dspira/images/receiver-electronics/rtl-sdr-sample-rate.png"]
+  - ["dspira-lessons/images/RTL_SDR_source.png", "/dspira/images/receiver-electronics/rtl-sdr-source.png"]
+  - ["dspira-lessons/images/Sample_spectrum.png", "/dspira/images/observing/sample-spectrum.png"]
+  - ["dspira-lessons/images/Sample_spectrum_Fig2.png", "/dspira/images/observing/background-spectrum.png"]
+  - ["dspira-lessons/images/SolderingStation.JPG", "/dspira/images/receiver-electronics/soldering-station.jpg"]
+  - ["dspira-lessons/images/Students_Obs_GC.png", "/dspira/images/program/students-observing-galactic-center.png"]
+  - ["dspira-lessons/images/UserDefinedBlocks.png", "/dspira/images/observing/user-defined-blocks.png"]
+  - ["dspira-lessons/images/filtered_nocal.png", "/dspira/images/observing/uncalibrated-spectrum.png"]
+  - ["dspira-lessons/images/index", "/dspira/"]
+  - ["dspira-lessons/images/index.html", "/dspira/"]
+  - ["dspira-lessons/images/nsf.svg", "/dspira/images/branding/nsf.svg"]
+  - ["dspira-lessons/images/sys_T&G.png", "/dspira/images/observing/system-temperature-and-gain.png"]
+  - ["dspira-lessons/images/wvu.svg", "/dspira/images/branding/wvu.svg"]
+  - ["dspira-lessons/index", "/dspira/"]
+  - ["dspira-lessons/index.html", "/dspira/"]
+  - ["dspira-lessons/iq/", "/dspira/iq/"]
+  - ["dspira-lessons/labs/", "/dspira/where-dspira-is-used/"]
+  - ["dspira-lessons/lesson-modules/", "/dspira/all/"]
+  - ["dspira-lessons/newpost/", "/dspira/contribute/"]
+  - ["dspira-lessons/rSFLHSL", "/dspira/"]
+  - ["dspira-lessons/spectrometer_w_cal_Instructions", "/dspira/running-the-spectrometer/"]
+  - ["dspira-lessons/tags/hobbyists", "/dspira/all/"]
+  - ["dspira-lessons/tags/hobbyists/", "/dspira/all/"]
+  - ["dspira-lessons/tags/hobbyists/index", "/dspira/all/"]
+  - ["dspira-lessons/tags/hobbyists/index.html", "/dspira/all/"]
+  - ["dspira-lessons/tags/school-teachers", "/dspira/all/"]
+  - ["dspira-lessons/tags/school-teachers/", "/dspira/all/"]
+  - ["dspira-lessons/tags/school-teachers/index", "/dspira/all/"]
+  - ["dspira-lessons/tags/school-teachers/index.html", "/dspira/all/"]
+  - ["dspira-lessons/tags/students", "/dspira/all/"]
+  - ["dspira-lessons/tags/students/", "/dspira/all/"]
+  - ["dspira-lessons/tags/students/index", "/dspira/all/"]
+  - ["dspira-lessons/tags/students/index.html", "/dspira/all/"]
+  - ["dspira-lessons/tour", "/dspira/"]
+  - ["dspira-lessons/tour/", "/dspira/"]
+  - ["dspira-lessons/user-levels/", "/dspira/teach/"]
+  - ["dspira-lessons/wvurail/", "/dspira/"]
+  - ["dspira/", "/dspira/"]
+  - ["dspira/Delete/01_1/", "/dspira/dsp-lab-introduction/"]
+  - ["dspira/Delete/01_1/README.md", "/dspira/dsp-lab-introduction/"]
+  - ["dspira/Delete/03_1/", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira/Delete/03_1/README.md", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira/Delete/fourier/", "/dspira/fourier/"]
+  - ["dspira/Delete/fourier/index", "/dspira/fourier/"]
+  - ["dspira/Delete/fourier/index.html", "/dspira/fourier/"]
+  - ["dspira/README.md", "/dspira/"]
+  - ["dspira/archive/DSPIRA_LNA_assembly.pdf", "/dspira/lna-construction/"]
+  - ["dspira/gbtdrift/", "/dspira/notebooks/gbt-drift/"]
+  - ["dspira/gbtdrift/gbt.ipynb", "/dspira/lesson-examples/gbt-drift/gbt_drift_scan.ipynb"]
+  - ["dspira/gbtdrift/index.html", "/dspira/notebooks/gbt-drift/"]
+  - ["dspira/grc-flowgraphs/", "/dspira/dsp-examples/"]
+  - ["dspira/grc-flowgraphs/README.md", "/dspira/dsp-examples/"]
+  - ["dspira/grc-flowgraphs/a1.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/signal-controls.grc"]
+  - ["dspira/grc-flowgraphs/a2.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/signal-controls.grc"]
+  - ["dspira/grc-flowgraphs/convolution.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/convolution.grc"]
+  - ["dspira/grc-flowgraphs/custom_noisegen.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/noise-generator.grc"]
+  - ["dspira/grc-flowgraphs/ex01_1.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/signal-source.grc"]
+  - ["dspira/grc-flowgraphs/ex01_2.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/time-display.grc"]
+  - ["dspira/grc-flowgraphs/ex01_3.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/signal-combination.grc"]
+  - ["dspira/grc-flowgraphs/ex01_4.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/signal-basics/frequency-display.grc"]
+  - ["dspira/grc-flowgraphs/fmradio.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/receivers/fm-receiver.grc"]
+  - ["dspira/grc-flowgraphs/fmradio.py", "VURAIL/gr-radio_astro/tree/new-site/examples/dspira"]
+  - ["dspira/grc-flowgraphs/fmradioeq.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/receivers/fm-receiver-equalizer.grc"]
+  - ["dspira/grc-flowgraphs/fourier%20series.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/fourier-series.grc"]
+  - ["dspira/grc-flowgraphs/fourierseries_square.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/square-wave-series.grc"]
+  - ["dspira/grc-flowgraphs/fourierseries_triangle.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/triangle-wave-series.grc"]
+  - ["dspira/grc-flowgraphs/ft_sine_cos.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/sine-cosine-transforms.grc"]
+  - ["dspira/grc-flowgraphs/ftpairs.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/transform-pairs.grc"]
+  - ["dspira/grc-flowgraphs/fundamentalfreq.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/filters/fundamental-frequency-fir.grc"]
+  - ["dspira/grc-flowgraphs/fundamentalfreq_IIR.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/filters/fundamental-frequency-iir.grc"]
+  - ["dspira/grc-flowgraphs/mixing_demo_sines.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/modulation/sine-mixing.grc"]
+  - ["dspira/grc-flowgraphs/mixing_demo_sines_freq_amplitude_modulation.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/modulation/frequency-amplitude-modulation.grc"]
+  - ["dspira/grc-flowgraphs/movavggeir.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/filters/moving-average-block.grc"]
+  - ["dspira/grc-flowgraphs/movingaverage.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/filters/moving-average-comparison.grc"]
+  - ["dspira/grc-flowgraphs/pfb_spectrometer.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/spectrometry/polyphase-spectrometer.grc"]
+  - ["dspira/grc-flowgraphs/pfb_spectrometer_pluto.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/spectrometry/polyphase-spectrometer-pluto.grc"]
+  - ["dspira/grc-flowgraphs/pfb_spectrometer_rtlsdr.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/spectrometry/polyphase-spectrometer-rtl-sdr.grc"]
+  - ["dspira/grc-flowgraphs/sampling.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/sampling/sampling.grc"]
+  - ["dspira/grc-flowgraphs/sampling_demo.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/sampling/sampling-demo.grc"]
+  - ["dspira/grc-flowgraphs/sawfft.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/fourier-analysis/sawtooth-transform.grc"]
+  - ["dspira/grc-flowgraphs/spectrometer.py", "VURAIL/gr-radio_astro/tree/new-site/examples/dspira"]
+  - ["dspira/grc-flowgraphs/spectrometer_demo_lime.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/spectrometry/limesdr-spectrometer-demo.grc"]
+  - ["dspira/grc-flowgraphs/spectrometer_pfb_lime.grc", "VURAIL/gr-radio_astro/blob/new-site/examples/dspira/spectrometry/limesdr-polyphase-spectrometer.grc"]
+  - ["dspira/grc-flowgraphs/top_block.py", "VURAIL/gr-radio_astro/tree/new-site/examples/dspira"]
+  - ["dspira/labs", "/dspira/course/"]
+  - ["dspira/labs/", "/dspira/course/"]
+  - ["dspira/labs/01", "/dspira/dsp-lab-introduction/"]
+  - ["dspira/labs/01/", "/dspira/dsp-lab-introduction/"]
+  - ["dspira/labs/01/README.md", "/dspira/dsp-lab-introduction/"]
+  - ["dspira/labs/01/img/*", "/dspira/dsp-lab-introduction/"]
+  - ["dspira/labs/02", "/dspira/dsp-lab-software-defined-radio/"]
+  - ["dspira/labs/02/", "/dspira/dsp-lab-software-defined-radio/"]
+  - ["dspira/labs/02/README.md", "/dspira/dsp-lab-software-defined-radio/"]
+  - ["dspira/labs/02/img/*", "/dspira/dsp-lab-software-defined-radio/"]
+  - ["dspira/labs/03", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira/labs/03/", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira/labs/03/README.md", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira/labs/03/img/*", "/dspira/dsp-lab-fourier-series/"]
+  - ["dspira/labs/04", "/dspira/dsp-lab-digital-filters/"]
+  - ["dspira/labs/04/", "/dspira/dsp-lab-digital-filters/"]
+  - ["dspira/labs/04/README.md", "/dspira/dsp-lab-digital-filters/"]
+  - ["dspira/labs/04/img/*", "/dspira/dsp-lab-digital-filters/"]
+  - ["dspira/labs/05", "/dspira/dsp-lab-radio-astronomy/"]
+  - ["dspira/labs/05/", "/dspira/dsp-lab-radio-astronomy/"]
+  - ["dspira/labs/05/I_Q_quadrature_sampling.html", "/dspira/iq/"]
+  - ["dspira/labs/05/README.md", "/dspira/dsp-lab-radio-astronomy/"]
+  - ["dspira/labs/05/img/*", "/dspira/dsp-lab-radio-astronomy/"]
+  - ["dspira/labs/06", "/dspira/building-a-horn-telescope/"]
+  - ["dspira/labs/06/", "/dspira/building-a-horn-telescope/"]
+  - ["dspira/labs/06/2018_06_22.pdf", "/dspira/assets/hardware/assembly/assembly-guide-2018.pdf"]
+  - ["dspira/labs/06/DSPIRA_Horn_Assembly.pdf", "/dspira/assets/lessons/horn-construction/horn-and-can-assembly-2021.pdf"]
+  - ["dspira/labs/06/DSPIRA_memo2_LNA.pdf", "/dspira/assets/hardware/docs/amplifier-design-2017.pdf"]
+  - ["dspira/labs/06/README.md", "/dspira/building-a-horn-telescope/"]
+  - ["dspira/labs/06/img/freq_vs_radial_velocity.pdf", "/dspira/assets/lessons/astronomy-figures/frequency-and-radial-velocity.pdf"]
+  - ["dspira/labs/06/img/galactic_rotation.pdf", "/dspira/assets/lessons/astronomy-figures/galactic-rotation.pdf"]
+  - ["dspira/labs/07", "/dspira/observing-and-mapping-the-sky/"]
+  - ["dspira/labs/07/", "/dspira/observing-and-mapping-the-sky/"]
+  - ["dspira/labs/07/README.md", "/dspira/observing-and-mapping-the-sky/"]
+  - ["dspira/labs/07/img/*", "/dspira/observing-and-mapping-the-sky/"]
+  - ["dspira/labs/README.md", "/dspira/course/"]
+  - ["dspira/lectures/", "/dspira/teaching-resources/"]
+  - ["dspira/lectures/2018/", "/dspira/teaching-resources/"]
+  - ["dspira/lectures/2018/Astronomy/1.pptx", "/dspira/assets/lessons/lectures/astronomy/introduction-to-astronomy-2018.pptx"]
+  - ["dspira/lectures/2018/Astronomy/2.pptx", "/dspira/assets/lessons/lectures/astronomy/motion-of-the-sky-2018.pptx"]
+  - ["dspira/lectures/2018/Astronomy/2hw.pdf", "/dspira/understanding-celestial-coordinates/"]
+  - ["dspira/lectures/2018/Astronomy/3.pptx", "/dspira/assets/lessons/lectures/astronomy/planning-observations-2018.pptx"]
+  - ["dspira/lectures/2018/Astronomy/4.pptx", "/dspira/assets/lessons/lectures/astronomy/dark-matter-2018.pptx"]
+  - ["dspira/lectures/2018/Astronomy/5.pptx", "/dspira/assets/lessons/lectures/astronomy/galactic-rotation-2018.pptx"]
+  - ["dspira/lectures/2018/Astronomy/6.pptx", "/dspira/assets/lessons/lectures/astronomy/your-observations-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/SP%20for%20RA%20Lecture%203.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/fourier-transform-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/imagndeconv.pdf", "/dspira/assets/lessons/lectures/radio-astronomy/imaging-and-deconvolution-wilner-2014.pdf"]
+  - ["dspira/lectures/2018/DSP/lecture1.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/signals-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/lecture2.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/fourier-series-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/lecture3.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/fourier-transform-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/lecture3pr.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/fourier-project-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/lecture4.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/filters-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/lecture5.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/sampling-2018.pptx"]
+  - ["dspira/lectures/2018/DSP/lecture6.pptx", "/dspira/assets/lessons/lectures/digital-signal-processing/mixing-2018.pptx"]
+  - ["dspira/lectures/2018/index.html", "/dspira/teaching-resources/"]
+  - ["dspira/lectures/astronomy/", "/dspira/teaching-resources/#astronomy-slides"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0706.pdf", "/dspira/assets/lessons/lectures/astronomy/light-and-telescopes.pdf"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0707.pdf", "/dspira/assets/lessons/lectures/astronomy/doppler-effect-and-telescopes.pdf"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0710.pdf", "/dspira/assets/lessons/lectures/astronomy/stars.pdf"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0711.pdf", "/dspira/assets/lessons/lectures/astronomy/stellar-evolution.pdf"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0712.pdf", "/dspira/assets/lessons/lectures/astronomy/discovery-of-the-milky-way.pdf"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0713.pdf", "/dspira/assets/lessons/lectures/astronomy/all-galaxies-great-and-small.pdf"]
+  - ["dspira/lectures/astronomy/DJP_Lectures/RET_0714.pdf", "/dspira/assets/lessons/lectures/astronomy/galaxy-interactions-and-dark-matter.pdf"]
+  - ["dspira/lectures/astronomy/LDA_Lectures/RET_DSP_Dark_Matter.pdf", "/dspira/assets/lessons/lectures/astronomy/dark-matter.pdf"]
+  - ["dspira/lectures/astronomy/LDA_Lectures/RET_DSP_Gravity.pdf", "/dspira/assets/lessons/lectures/astronomy/gravity.pdf"]
+  - ["dspira/lectures/astronomy/LDA_Lectures/RET_DSP_Intro.pdf", "/dspira/assets/lessons/lectures/astronomy/units-and-scales.pdf"]
+  - ["dspira/lectures/astronomy/LDA_Lectures/RET_DSP_MotionOfSky1.pdf", "/dspira/assets/lessons/lectures/astronomy/motion-of-the-sky.pdf"]
+  - ["dspira/lectures/astronomy/LDA_Lectures/RET_DSP_Rotation_Curves.pdf", "/dspira/assets/lessons/lectures/astronomy/rotation-curves.pdf"]
+  - ["dspira/lectures/astronomy/LDA_Lectures/RET_SCP_Time_Planning_Observations.pdf", "/dspira/assets/lessons/lectures/astronomy/time-and-planning-observations.pdf"]
+  - ["dspira/lectures/astronomy/index", "/dspira/teaching-resources/#astronomy-slides"]
+  - ["dspira/lectures/astronomy/index.html", "/dspira/teaching-resources/#astronomy-slides"]
+  - ["dspira/lectures/index", "/dspira/teaching-resources/"]
+  - ["dspira/lectures/index.html", "/dspira/teaching-resources/"]
+  - ["dspira/linux/", "/dspira/command-line-and-git/"]
+  - ["dspira/linux/README.md", "/dspira/command-line-and-git/"]
+  - ["dspira/linux/cheatsheet,pdf", "/dspira/command-line-and-git/"]
+  - ["dspira/python/az_el2gal.py", "VURAIL/dspira/tree/new-site/lesson-examples/sky-mapping"]
+  - ["dspira/python/convert_to_temperature.py", "VURAIL/dspira/blob/new-site/lesson-examples/sky-mapping/convert_to_temperature.py"]
+  - ["dspira/python/hdf5_to_csv.py", "VURAIL/dspira/blob/new-site/lesson-examples/sky-mapping/hdf5_to_csv.py"]
+  - ["dspira/python/map_from_csv.py", "VURAIL/dspira/blob/new-site/lesson-examples/sky-mapping/map_from_csv.py"]
+  - ["dspira/python/map_h1_hdf5_drift.py", "VURAIL/dspira/blob/new-site/lesson-examples/sky-mapping/map_hydrogen_drift.py"]
+  - ["dspira/python/plot_total_power.py", "VURAIL/dspira/blob/new-site/lesson-examples/sky-mapping/plot_total_power.py"]
+  - ["dspira/resources/", "/dspira/teaching-resources/"]
+  - ["dspira/resources/README.md", "/dspira/teaching-resources/"]
+  - ["dspiratalk/", "/education/"]
+  - ["feed.xml", "/feed.xml"]
+  - ["frb/", "/where-we-work/"]
+  - ["gr-transient/*", "/dspira/research-examples/"]
+  - ["hirax/", "/where-we-work/"]
+  - ["images/dspira.jpg", "/where-we-work/"]
+  - ["images/dspira/40foot.jpg", "/images/dspira/40foot.jpg"]
+  - ["images/dspira/Resistor.jpg", "/images/dspira/Resistor.jpg"]
+  - ["images/dspira/gbthorn1.jpg", "/images/dspira/gbthorn1.jpg"]
+  - ["images/dspira/gnuradio.png", "/images/dspira/gnuradio.png"]
+  - ["images/dspira/group.jpg", "/images/dspira/group.jpg"]
+  - ["images/dspira/mornobs.jpg", "/images/dspira/mornobs.jpg"]
+  - ["images/dspira/nightobs.jpg", "/images/dspira/nightobs.jpg"]
+  - ["images/dspira/pic01.jpg", "/images/dspira/pic01.jpg"]
+  - ["images/dspira/pic02.jpg", "/images/dspira/pic02.jpg"]
+  - ["images/dspira/ping2.jpg", "/images/dspira/ping2.jpg"]
+  - ["images/dspira/ping3.JPG", "/images/dspira/ping3.JPG"]
+  - ["images/dspira/ping4.jpg", "/images/dspira/ping4.jpg"]
+  - ["images/dspira/pingeric.jpg", "/images/dspira/pingeric.jpg"]
+  - ["images/dspira/pingjohn.jpg", "/images/dspira/pingjohn.jpg"]
+  - ["images/dspira/pingwendy.jpg", "/images/dspira/pingwendy.jpg"]
+  - ["images/dspira/smallarr.jpg", "/images/dspira/smallarr.jpg"]
+  - ["images/dspira/timelapse.gif", "/images/dspira/timelapse.gif"]
+  - ["images/dspira/wvu.jpg", "/images/dspira/wvu.jpg"]
+  - ["images/dspira/wvurf.jpg", "/images/dspira/wvurf.jpg"]
+  - ["images/dspira2018/con0.jpg", "/images/dspira/dspira2018/con0.jpg"]
+  - ["images/dspira2018/con1.jpeg", "/images/dspira/dspira2018/con1.jpeg"]
+  - ["images/dspira2018/con2.jpg", "/images/dspira/dspira2018/con2.jpg"]
+  - ["images/dspira2018/con3.jpg", "/images/dspira/dspira2018/con3.jpg"]
+  - ["images/dspira2018/con4.jpg", "/images/dspira/dspira2018/con4.jpg"]
+  - ["images/dspira2018/con5.jpg", "/images/dspira/dspira2018/con5.jpg"]
+  - ["images/dspira2018/con6.jpg", "/images/dspira/dspira2018/con6.jpg"]
+  - ["images/dspira2018/cover.jpeg", "/images/dspira/dspira2018/cover.jpeg"]
+  - ["images/dspira2018/gb1.jpeg", "/images/dspira/dspira2018/gb1.jpeg"]
+  - ["images/dspira2018/gb2.jpeg", "/images/dspira/dspira2018/gb2.jpeg"]
+  - ["images/dspira2018/gb3.jpg", "/images/dspira/dspira2018/gb3.jpg"]
+  - ["images/dspira2018/gb4.jpg", "/images/dspira/dspira2018/gb4.jpg"]
+  - ["images/dspira2018/gb5.jpg", "/images/dspira/dspira2018/gb5.jpg"]
+  - ["images/dspira2018/group.jpeg", "/images/dspira/dspira2018/group.jpeg"]
+  - ["images/dspira2018/lna.jpg", "/images/dspira/dspira2018/lna.jpg"]
+  - ["images/dspira2018/stud0.jpeg", "/images/dspira/dspira2018/stud0.jpeg"]
+  - ["images/dspira2018/stud1.jpeg", "/images/dspira/dspira2018/stud1.jpeg"]
+  - ["images/dspira2018/stud2.jpg", "/images/dspira/dspira2018/stud2.jpg"]
+  - ["images/dspira2018/stud3.jpg", "/images/dspira/dspira2018/stud3.jpg"]
+  - ["images/dspira2018/stud4.jpeg", "/images/dspira/dspira2018/stud4.jpeg"]
+  - ["images/dspira2018/stud5.jpg", "/images/dspira/dspira2018/stud5.jpg"]
+  - ["images/dspira2018/stud6.jpg", "/images/dspira/dspira2018/stud6.jpg"]
+  - ["images/dspira2018/stud7.jpg", "/images/dspira/dspira2018/stud7.jpg"]
+  - ["images/dspira2018/stud8.jpeg", "/images/dspira/dspira2018/stud8.jpeg"]
+  - ["images/dspira2018/stud9.jpg", "/images/dspira/dspira2018/stud9.jpg"]
+  - ["images/dspira2018/ug1.jpeg", "/images/dspira/dspira2018/ug1.jpeg"]
+  - ["images/dspira2018/ug2.jpeg", "/images/dspira/dspira2018/ug2.jpeg"]
+  - ["images/frb.jpg", "/where-we-work/"]
+  - ["images/hirax8dish17.jpg", "/where-we-work/"]
+  - ["images/hirax_logo.png", "/where-we-work/"]
+  - ["images/people/kbandura.jpg", "/images/people/kbandura.jpg"]
+  - ["images/spotlight01.jpg", "/where-we-work/"]
+  - ["images/spotlight02.jpg", "/where-we-work/"]
+  - ["index", "/"]
+  - ["index.html", "/"]
+  - ["lightwork/", "/lightwork/"]
+  - ["lightwork/LightWorkMemo034-SimpleBase-r5.pdf", "/lightwork/memos/memo-034-r5.pdf"]
+  - ["lightwork/LightWorkMemo32-PailOfMilkyWay-r5.pdf", "/lightwork/memos/memo-032-r5.pdf"]
+  - ["lightwork/MilkyWay+Students+Teachers-r5.pptx", "/lightwork/presentations/milky-way-students-and-teachers-r5.pptx"]
+  - ["lightwork/MilkyWayViewPoints.pages", "VURAIL/lightwork/blob/new-site/sources/worksheets/milky-way-viewpoints.pages"]
+  - ["lightwork/MilkyWayViewPoints.pdf", "/lightwork/worksheets/milky-way-viewpoints.pdf"]
+  - ["lightwork/README.md", "/lightwork/"]
+  - ["lightwork/bin/myip", "VURAIL/lightwork/blob/main/bin/myip"]
+  - ["lightwork/bin/routerip", "VURAIL/lightwork/blob/main/bin/routerip"]
+  - ["lightwork/memos/LightWork0030-r1-ATaleOfThreeLNAs.pdf", "/lightwork/memos/memo-030-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo000-r3.pdf", "/lightwork/memos/memo-000-r3.pdf"]
+  - ["lightwork/memos/LightWorkMemo001-01.pdf", "/lightwork/memos/memo-001-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo002-r2.pdf", "/lightwork/memos/memo-002-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo003-r2.pdf", "/lightwork/memos/memo-003-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo004-r3.pdf", "/lightwork/memos/memo-004-r3.pdf"]
+  - ["lightwork/memos/LightWorkMemo006-r6.pdf", "/lightwork/memos/memo-006-r6.pdf"]
+  - ["lightwork/memos/LightWorkMemo008-r1.pdf", "/lightwork/memos/memo-008-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo009-r3.pdf", "/lightwork/memos/memo-009-r3.pdf"]
+  - ["lightwork/memos/LightWorkMemo010-4.pdf", "/lightwork/memos/memo-010-r4.pdf"]
+  - ["lightwork/memos/LightWorkMemo014r9.pdf", "/lightwork/memos/memo-014-r9.pdf"]
+  - ["lightwork/memos/LightWorkMemo015-2.pdf", "/lightwork/memos/memo-015-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo016-1.pdf", "/lightwork/memos/memo-016-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo018-r1.pdf", "/lightwork/memos/memo-018-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo019-r1.pdf", "/lightwork/memos/memo-019-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo020-r3.pdf", "/lightwork/memos/memo-020-r5.pdf"]
+  - ["lightwork/memos/LightWorkMemo020-r5.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-020-r5.pages"]
+  - ["lightwork/memos/LightWorkMemo020-r5.pdf", "/lightwork/memos/memo-020-r5.pdf"]
+  - ["lightwork/memos/LightWorkMemo021-r6.pdf", "/lightwork/memos/memo-021-r6.pdf"]
+  - ["lightwork/memos/LightWorkMemo021-r7.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-021-r7.pages"]
+  - ["lightwork/memos/LightWorkMemo022-r1.pdf", "/lightwork/memos/history/memo-022-r1.pdf"]
+  - ["lightwork/memos/LightWorkMemo022-r13.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-022-r14.pages"]
+  - ["lightwork/memos/LightWorkMemo022-r13.pdf", "/lightwork/memos/history/memo-022-r13.pdf"]
+  - ["lightwork/memos/LightWorkMemo022-r14.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-022-r14.pages"]
+  - ["lightwork/memos/LightWorkMemo022-r14.pdf", "/lightwork/memos/memo-022-r14.pdf"]
+  - ["lightwork/memos/LightWorkMemo023-r1.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-023-r2.pages"]
+  - ["lightwork/memos/LightWorkMemo023-r2-EventCapture.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-023-r2.pages"]
+  - ["lightwork/memos/LightWorkMemo023-r2-EventCapture.pdf", "/lightwork/memos/memo-023-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo024-r2-Armed.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-024-r2.pages"]
+  - ["lightwork/memos/LightWorkMemo024-r2-Armed.pdf", "/lightwork/memos/memo-024-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo025-r2.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-025-r5.pages"]
+  - ["lightwork/memos/LightWorkMemo025-r2.pdf", "/lightwork/memos/memo-025-r5.pdf"]
+  - ["lightwork/memos/LightWorkMemo025-r5-DetectingPulsars.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-025-r5.pages"]
+  - ["lightwork/memos/LightWorkMemo025-r5-DetectingPulsars.pdf", "/lightwork/memos/memo-025-r5.pdf"]
+  - ["lightwork/memos/LightWorkMemo026-r1.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-026-r2.pages"]
+  - ["lightwork/memos/LightWorkMemo026-r2-CalibrateMaps.pages", "VURAIL/lightwork/blob/new-site/sources/memos/memo-026-r2.pages"]
+  - ["lightwork/memos/LightWorkMemo026-r2-CalibrateMaps.pdf", "/lightwork/memos/memo-026-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo027-r2-4HornEvents.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-027-r2.docx"]
+  - ["lightwork/memos/LightWorkMemo027-r2-4HornEvents.pdf", "/lightwork/memos/memo-027-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo028-r7-NoiseTemp.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-028-r7.docx"]
+  - ["lightwork/memos/LightWorkMemo028-r7-NoiseTemp.pdf", "/lightwork/memos/LightWorkMemo028-r7-NoiseTemp.pdf"]
+  - ["lightwork/memos/LightWorkMemo029-r2-HydrogenLineProject.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-029-r2.docx"]
+  - ["lightwork/memos/LightWorkMemo029-r2-HydrogenLineProject.pdf", "/lightwork/memos/memo-029-r2.pdf"]
+  - ["lightwork/memos/LightWorkMemo031.pdf", "/lightwork/memos/memo-031.pdf"]
+  - ["lightwork/memos/LightWorkMemo032-PailOfMilkyWay-r5.pdf", "/lightwork/memos/LightWorkMemo032-PailOfMilkyWay-r5.pdf"]
+  - ["lightwork/memos/LightWorkMemo034-SimpleBase-r5.pdf", "/lightwork/memos/memo-034-r5.pdf"]
+  - ["lightwork/memos/LightWorkMemo035-ConeHorn-r4.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-035-r6.docx"]
+  - ["lightwork/memos/LightWorkMemo035-ConeHorn-r4.pdf", "/lightwork/memos/memo-035-r6.pdf"]
+  - ["lightwork/memos/LightWorkMemo035-ConeHorn-r5.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-035-r6.docx"]
+  - ["lightwork/memos/LightWorkMemo035-ConeHorn-r5.pdf", "/lightwork/memos/memo-035-r6.pdf"]
+  - ["lightwork/memos/LightWorkMemo035-ConeHorn-r6.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-035-r6.docx"]
+  - ["lightwork/memos/LightWorkMemo035-ConeHorn-r6.pdf", "/lightwork/memos/memo-035-r6.pdf"]
+  - ["lightwork/memos/LightWorkMemo036-ConeHornBase-r7.docx", "VURAIL/lightwork/blob/new-site/sources/memos/memo-036-r7.docx"]
+  - ["lightwork/memos/LightWorkMemo036-ConeHornBase-r7.pdf", "/lightwork/memos/memo-036-r7.pdf"]
+  - ["lightwork/memos/URSI-OpenSourceRadioTelescopesLangston-r4.docx", "VURAIL/lightwork/blob/main/memos/URSI-OpenSourceRadioTelescopesLangston-r4.docx"]
+  - ["lightwork/notes/ElAxisCm.pdf", "/lightwork/notes/ElAxisCm.pdf"]
+  - ["lightwork/notes/ElAxisCm.png", "/lightwork/templates/elevation-axis/elevation-axis.png"]
+  - ["lightwork/notes/ElAxisCm.py", "VURAIL/lightwork/blob/new-site/sources/templates/elevation_axis.py"]
+  - ["lightwork/notes/ElAxisCm.svg", "/lightwork/templates/elevation-axis/elevation-axis.svg"]
+  - ["lightwork/notes/ElMountTemplate-r2.pdf", "/lightwork/templates/elevation-mount/elevation-mount-r2.pdf"]
+  - ["lightwork/notes/ElMountTemplate-r2.png", "/lightwork/templates/elevation-mount/elevation-mount-r2.png"]
+  - ["lightwork/notes/ElMountTemplate.pages", "VURAIL/lightwork/blob/new-site/sources/templates/elevation-mount-r1.pages"]
+  - ["lightwork/notes/ElMountTemplate.pdf", "/lightwork/templates/elevation-mount/elevation-mount-r2.pdf"]
+  - ["lightwork/notes/ElMountTemplate.png", "/lightwork/templates/elevation-mount/elevation-mount-r2.png"]
+  - ["lightwork/notes/gpsnotes.txt", "/lightwork/reference/computers/gps-setup.txt"]
+  - ["lightwork/notes/interface.txt", "VURAIL/lightwork/blob/main/notes/interface.txt"]
+  - ["lightwork/notes/interfaces.208", "VURAIL/lightwork/blob/main/notes/interfaces.208"]
+  - ["lightwork/notes/interfaces.dynamic", "VURAIL/lightwork/blob/main/notes/interfaces.dynamic"]
+  - ["pdf/DELETE/RET_Flyerv2.1.pdf", "/education/dspira-2018/"]
+  - ["pdf/andy.pdf", "/assets/reports/2018/andy-dyck-interferometer.pdf"]
+  - ["pdf/rhys.pdf", "/assets/reports/2018/rhys-lockard-gnu-radio.pdf"]
+  - ["people", "/people/"]
+  - ["people/", "/people/"]
+  - ["projects", "/where-we-work/"]
+  - ["projects/", "/where-we-work/"]
+  - ["ret-dspira/", "/education/"]

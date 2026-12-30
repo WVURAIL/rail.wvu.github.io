@@ -74,6 +74,13 @@ For a lesson page before December 24, 2026, open the [history of the old reposit
 
 3. Reply with the address of the new page.
 
+Visitors can look up an old page themselves at [rail.wvu.edu/moved/](https://rail.wvu.edu/moved/).
+That page is built from old-addresses.csv. After you change the table, run this and commit both files, or the build fails:
+
+```sh
+python3 .github/scripts/make_moved_pages.py
+```
+
 ## When a check fails
 
 | Workflow | Runs | What a failure means |
