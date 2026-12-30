@@ -1,0 +1,23 @@
+# Written by .github/scripts/make_moved_pages.py from .github/old-addresses.csv.
+# Do not edit by hand: change the table, run the script, commit the result.
+#
+# A lesson's address, and the names its page had on wvurail.org where they
+# differ from its title now. The lesson layout shows them under the title.
+"/assembling-the-feed-can/": ["Detailed Instructions for Assembling the CAN"]
+"/categories/observing/": ["Horn Operation Tutorials"]
+"/command-line-and-git/": ["A Very Very Basic Linux Cheat Sheet"]
+"/contribute/": ["New Post"]
+"/digital-signal-processing-lectures/": ["Digital Signal Processing"]
+"/forum/": ["Antennas Forum", "Astronomy Forum", "Digital Signal Processing Forum", "DSPIRA Forum", "Electronics Forum", "GNURadio Forum"]
+"/install-software/": ["Installing gr-radio_astro", "Installing gr-radio_astro on Ubuntu 20.04"]
+"/installing-plutosdr/": ["PlutoSDR software Installation"]
+"/iq/": ["IQ Mixing - Quadrature Signals"]
+"/notebooks/gbt-drift/": ["GNU Radio and GBT"]
+"/raspberry-pi-overview/": ["Download and Install WVURAIL Radio Astronomy OS for Raspberry Pi"]
+"/running-the-spectrometer/": ["Instructions on Running spectrometer_w_cal", "Running the systemp_w_calibration.grc Program"]
+"/setting-up-a-two-horn-interferometer/": ["Setting Up a 2 Horn Interferometer"]
+"/teaching-resources/": ["DSP Lectures", "Lecture Slides from Dr. Loren Anderson"]
+"/ubuntu-spectrometer-bootable-usb/": ["Installing Ubuntu 22.04 with spectrometer_w_cal.grc on Bootable Flashdrive"]
+"/understanding-celestial-coordinates/": ["Astronomy Activity : Understanding Celestial Coordinate Systems"]
+"/where-dspira-is-used/": ["DSPIRA Associate Research Labs"]
+"/wisrd-cosmic-rays-and-radio/": ["WISRD update"]

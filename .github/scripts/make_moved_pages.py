@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Write _data/moved_pages.yml, the data behind /moved/ ("Where did my page go?").
+"""Write _data/moved_pages.yml, the data behind /moved/ ("Where did my page go?"),
+and dspira/_data/former_names.yml, the "Formerly ..." line under a lesson's title.
 
 The source is .github/old-addresses.csv. This script adds what the table does
 not hold: the name of each old page and of its new page, read from the live
@@ -23,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TABLE = ROOT / ".github" / "old-addresses.csv"
 DATA = ROOT / "_data" / "moved_pages.yml"
+FORMER = ROOT / "dspira" / "_data" / "former_names.yml"
+LESSONS = "/dspira"   # where the lesson site is served; its pages know their address without this
 OLD = "https://wvurail.org/"
 NEW = "https://rail.wvu.edu"
 
@@ -87,6 +90,37 @@ NEW_NAMES = {
     "/dspira/": "DSPIRA home page",
     "/education/": "Education",
 }
+
+
+# Spelling mistakes in old names, corrected where a new page shows the name.
+SPELLING = {"Processsing": "Processing", "Assiciate": "Associate"}
+
+
+def same_name(one, other):
+    """True when two names differ only in case, spacing or punctuation."""
+    plain = lambda name: re.sub(r"[^a-z0-9]", "", name.lower().replace("&", "and"))
+    return plain(one) == plain(other)
+
+
+def former_names(sites):
+    """New lesson address -> the different names its old pages had.
+
+    Only names read from an old page count, not the ones NAMES supplies, and
+    not the lists of an old site (categories, tags) or its leftover copies.
+    """
+    former = {}
+    for site in sites:
+        for page in site["pages"]:
+            old, new = page["old"], page["new"].split("#")[0]
+            if not new.startswith(LESSONS + "/") or old in NAMES or re.search(r"/(categories|tags|Delete)/", old):
+                continue
+            name = page["old_name"]
+            for wrong, right in SPELLING.items():
+                name = name.replace(wrong, right)
+            names = former.setdefault(new[len(LESSONS):], [])
+            if not same_name(name, page["new_name"]) and name not in names:
+                names.append(name)
+    return {address: names for address, names in sorted(former.items()) if names}
 
 
 def read_table():
@@ -180,6 +214,18 @@ def build():
     lines += ["  - " + json.dumps(list(row), ensure_ascii=False) for row in rows]
     DATA.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{DATA.relative_to(ROOT)}: {sum(len(s['pages']) for s in sites)} pages, {len(rows)} rows")
+
+    former = former_names(sites)
+    lines = [
+        "# Written by .github/scripts/make_moved_pages.py from .github/old-addresses.csv.",
+        "# Do not edit by hand: change the table, run the script, commit the result.",
+        "#",
+        "# A lesson's address, and the names its page had on wvurail.org where they",
+        "# differ from its title now. The lesson layout shows them under the title.",
+    ]
+    lines += [f"{json.dumps(address)}: {json.dumps(names, ensure_ascii=False)}" for address, names in former.items()]
+    FORMER.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"{FORMER.relative_to(ROOT)}: {len(former)} lessons")
 
 
 def check():
