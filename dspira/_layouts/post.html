@@ -46,6 +46,11 @@ targets it for images, tables and figures in the markdown.
             {%- if page.summary %}
             <p class="fs-5 mb-0">{{ page.summary }}</p>
             {%- endif %}
+            {%- comment %}A returning visitor knows the lesson by its old name: _data/former_names.yml.{% endcomment %}
+            {%- assign former = site.data.former_names[page.url] %}
+            {%- if former %}
+            <p class="small mt-3 mb-0">Formerly {% for name in former %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}“{{ name | escape }}”{% endfor %} on wvurail.org.</p>
+            {%- endif %}
          </div>
       </div>
    </div>
