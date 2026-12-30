@@ -14,7 +14,7 @@
 "/iq/": ["IQ Mixing - Quadrature Signals"]
 "/notebooks/gbt-drift/": ["GNU Radio and GBT"]
 "/raspberry-pi-overview/": ["Download and Install WVURAIL Radio Astronomy OS for Raspberry Pi"]
-"/running-the-spectrometer/": ["Instructions on Running spectrometer_w_cal", "Running the systemp_w_calibration.grc Program"]
+"/running-the-spectrometer/": ["Instructions on Running spectrometer_w_cal", "Running the spectrometer_w_cal.grc Program"]
 "/setting-up-a-two-horn-interferometer/": ["Setting Up a 2 Horn Interferometer"]
 "/teaching-resources/": ["DSP Lectures", "Lecture Slides from Dr. Loren Anderson"]
 "/ubuntu-spectrometer-bootable-usb/": ["Installing Ubuntu 22.04 with spectrometer_w_cal.grc on Bootable Flashdrive"]
