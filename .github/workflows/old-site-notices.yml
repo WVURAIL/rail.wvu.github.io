@@ -1,0 +1,34 @@
+# Weekly check of the "See this page on the new site" links on the old lesson
+# sites, wvurail.org/dspira-lessons and wvurail.org/dspira.
+#
+# Those links come from a copy of old-addresses.csv in each old repository.
+# Nothing links the copies to the table, so they can go out of date when a
+# page here moves. The script's first lines say how to correct a copy.
+#
+# Delete this file when the old sites retire. See .github/OLD-WEBSITES.md.
+name: Old site notices
+
+on:
+  schedule:
+    # 13:41 UTC on Tuesdays. Off the hour, when GitHub's scheduled-job queue
+    # is shorter.
+    - cron: "41 13 * * 2"
+  workflow_dispatch:
+  # Run on any push that changes the table or this check.
+  push:
+    paths:
+      - ".github/old-addresses.csv"
+      - ".github/workflows/old-site-notices.yml"
+      - ".github/scripts/check_old_site_notices.py"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Compare and open the links
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 .github/scripts/check_old_site_notices.py
