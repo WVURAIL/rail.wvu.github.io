@@ -31,6 +31,7 @@ jobs:
         npm ci --prefix .github/site-tools
         npm test --prefix .github/site-tools
         node --test .github/tests/tools.test.cjs
+        python3 .github/scripts/make_moved_pages.py --check
     - name: Set up Ruby
       uses: ruby/setup-ruby@c04864c8440636611d91260c6d4f607989d5d39e # v1
       with:
@@ -59,6 +60,7 @@ jobs:
           where-we-work/index.html \
           who-we-work-with/index.html \
           contact/index.html \
+          moved/index.html \
           tools/index.html \
           tools/lst/index.html \
           tools/coord/index.html \
