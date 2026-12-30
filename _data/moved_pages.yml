@@ -67,7 +67,7 @@ sites:
       - {"old_name": "PlutoSDR software Installation", "old": "dspira-lessons/PlutoSDR_installation", "new_name": "Installing PlutoSDR software", "new": "/dspira/installing-plutosdr/"}
       - {"old_name": "Raspberry Pi", "old": "dspira-lessons/categories/raspberry-pi/", "new_name": "Software setup", "new": "/dspira/categories/software-setup/"}
       - {"old_name": "Raspberry Pi", "old": "dspira-lessons/RaspberryPi", "new_name": "Raspberry Pi", "new": "/dspira/raspberry-pi-overview/"}
-      - {"old_name": "Running the systemp_w_calibration.grc Program", "old": "dspira-lessons/HornOperation_runningSpectrometer", "new_name": "Running the calibrated spectrometer", "new": "/dspira/running-the-spectrometer/"}
+      - {"old_name": "Running the spectrometer_w_cal.grc Program", "old": "dspira-lessons/HornOperation_runningSpectrometer", "new_name": "Running the calibrated spectrometer", "new": "/dspira/running-the-spectrometer/"}
       - {"old_name": "SDR Options", "old": "dspira-lessons/SDR", "new_name": "SDR options", "new": "/dspira/sdr/"}
       - {"old_name": "Setting Up a 2 Horn Interferometer", "old": "dspira-lessons/SettingUp2HornInterferometer", "new_name": "Setting up a two-horn interferometer", "new": "/dspira/setting-up-a-two-horn-interferometer/"}
       - {"old_name": "Setting up the Telescope", "old": "dspira-lessons/Telescope_Setup", "new_name": "Setting up the telescope", "new": "/dspira/setting-up-the-telescope/"}
