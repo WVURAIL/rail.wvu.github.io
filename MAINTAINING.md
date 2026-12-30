@@ -91,6 +91,7 @@ python3 .github/scripts/make_moved_pages.py
 | Validate memos in `lightwork`, Check gr-radio_astro, Check links in `transient-search` | On every change there | The change has a mistake. Correct it or revert it |
 | Links | Sundays | A link stopped working. Replace it. If a whole website is down, the report lists its links and the run does not fail |
 | Lesson count and modules | Mondays | Someone added or removed a lesson. Update `materials.lesson_count` in `_data/education.yml` |
+| Old site notices | Tuesdays | A "See this page on the new site" link on an old lesson page is out of date, or its page here does not open. The message names the page. The first lines of `.github/scripts/check_old_site_notices.py` say how to correct it |
 | Old websites | Daily | One of the wvurail.org sites is offline. The message shows the command that publishes it again. It needs the [GitHub CLI](https://cli.github.com): install it and run `gh auth login` once |
 
 Dependabot opens pull requests when a package or a GitHub action has a new version. In this repository, small updates merge by themselves and larger ones wait for you. In the other repositories, all of them wait for you.

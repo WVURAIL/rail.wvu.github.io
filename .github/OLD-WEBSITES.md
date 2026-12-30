@@ -28,6 +28,7 @@ Renew wvurail.org at Squarespace, through May 22, 2029. The steps below need it 
 ## July 1, 2028: send visitors to the new website
 
 Delete `.github/workflows/old-websites.yml` first. Otherwise it reports the old sites as offline every day.
+Delete `.github/workflows/old-site-notices.yml` and `.github/scripts/check_old_site_notices.py` with it.
 
 1. In `wvurail.github.io`, replace the pages with two files:
    - an `index.html` that forwards to `https://rail.wvu.edu/`
